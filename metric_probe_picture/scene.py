@@ -1,6 +1,12 @@
 ﻿"""Central composition module for the project-map sun picture."""
 
 from metric_probe_picture.canvas import Canvas, render_canvas
+from metric_probe_picture.complexity_maze import choose_ray_path
+from metric_probe_picture.dead_code import used_shell
+from metric_probe_picture.duplicate_stamp_a import stamp_a
+from metric_probe_picture.duplicate_stamp_b import stamp_b
+from metric_probe_picture.lint_mistakes import swallow_everything
+from metric_probe_picture.maintainability_maze import compress_weather_symbol
 from metric_probe_picture.orbit_left import draw_orbit_left
 from metric_probe_picture.orbit_right import draw_orbit_right
 from metric_probe_picture.palette import Palette
@@ -26,3 +32,15 @@ def build_scene() -> list[str]:
     draw_orbit_right(canvas)
     center.paint(canvas)
     return render_canvas(canvas)
+
+
+def describe_probe() -> str:
+    """Touch intentional probe modules so the map and import list are busy."""
+    parts = [
+        choose_ray_path("north", 3, 4, False),
+        used_shell(),
+        str(len(stamp_a()) + len(stamp_b())),
+        str(swallow_everything("0")),
+        compress_weather_symbol(91, 73, 51, 31, 9),
+    ]
+    return " | ".join(parts)

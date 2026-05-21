@@ -1,4 +1,4 @@
-﻿"""Intentional mypy violations.
+"""Intentional mypy violations.
 
 EXPECTED[mypy]: return-value because `parse_brightness` returns str instead of int.
 EXPECTED[mypy]: assignment because `levels` is declared as list[int] but receives str.

@@ -1,4 +1,4 @@
-﻿"""Palette helpers for the fake picture."""
+"""Palette helpers for the fake picture."""
 
 from dataclasses import dataclass
 

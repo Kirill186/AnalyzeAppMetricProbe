@@ -1,4 +1,4 @@
-﻿"""Canvas primitives for the metric-probe picture."""
+"""Canvas primitives for the metric-probe picture."""
 
 from dataclasses import dataclass, field
 

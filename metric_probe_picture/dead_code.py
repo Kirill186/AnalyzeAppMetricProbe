@@ -1,4 +1,4 @@
-﻿"""Intentional Vulture dead-code probe.
+"""Intentional Vulture dead-code probe.
 
 EXPECTED[vulture]: unreachable code after return.
 EXPECTED[vulture]: unused function and unused variable findings.

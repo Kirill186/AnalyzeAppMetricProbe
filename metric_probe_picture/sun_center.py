@@ -1,4 +1,4 @@
-﻿"""The center of the project-map sun."""
+"""The center of the project-map sun."""
 
 from metric_probe_picture.canvas import Canvas
 

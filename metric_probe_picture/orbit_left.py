@@ -1,4 +1,4 @@
-﻿"""Left orbit for the map picture."""
+"""Left orbit for the map picture."""
 
 from metric_probe_picture.canvas import Canvas
 

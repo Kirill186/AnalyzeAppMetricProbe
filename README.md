@@ -1,4 +1,4 @@
-﻿# AnalyzeApp Metric Probe
+# AnalyzeApp Metric Probe
 
 This repository is intentionally broken. It is a small Python project designed to exercise AnalyzeApp overview metrics and the project map.
 

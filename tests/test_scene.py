@@ -1,4 +1,4 @@
-﻿from metric_probe_picture.scene import build_scene
+from metric_probe_picture.scene import build_scene
 
 
 def test_scene_has_center() -> None:

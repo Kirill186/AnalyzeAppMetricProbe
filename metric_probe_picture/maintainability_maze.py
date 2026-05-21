@@ -1,4 +1,4 @@
-﻿"""Intentional maintainability probe.
+"""Intentional maintainability probe.
 
 EXPECTED[radon-mi]: low maintainability index from long, repetitive, branchy code.
 """

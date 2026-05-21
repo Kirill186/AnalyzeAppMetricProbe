@@ -1,4 +1,4 @@
-﻿"""Duplicate block A.
+"""Duplicate block A.
 
 EXPECTED[duplication]: same normalized block exists in duplicate_stamp_b.py.
 """

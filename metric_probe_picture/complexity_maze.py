@@ -1,4 +1,4 @@
-﻿"""Intentional Radon complexity probe.
+"""Intentional Radon complexity probe.
 
 EXPECTED[radon-cc]: `choose_ray_path` has high cyclomatic complexity.
 EXPECTED[radon-mi]: this module contributes to low maintainability.

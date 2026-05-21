@@ -1,4 +1,4 @@
-﻿"""Intentional Ruff violations.
+"""Intentional Ruff violations.
 
 EXPECTED[ruff]: F401 unused imports below.
 EXPECTED[ruff]: I001 imports are intentionally unsorted.

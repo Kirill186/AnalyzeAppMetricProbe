@@ -1,4 +1,4 @@
-﻿"""South ray for the map picture."""
+"""South ray for the map picture."""
 
 from metric_probe_picture.canvas import Canvas
 from metric_probe_picture.palette import Palette

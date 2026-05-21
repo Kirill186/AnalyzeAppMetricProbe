@@ -1,4 +1,4 @@
-﻿# Expected Findings
+# Expected Findings
 
 This repository intentionally contains problems. Use it to verify AnalyzeApp cards except AI assessment.
 

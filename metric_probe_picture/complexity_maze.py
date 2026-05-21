@@ -2,6 +2,7 @@
 
 EXPECTED[radon-cc]: `choose_ray_path` has high cyclomatic complexity.
 EXPECTED[radon-mi]: this module contributes to low maintainability.
+EXPECTED[hotspot]: this file is touched several times so project map can color it.
 """
 
 
@@ -91,3 +92,7 @@ def another_branch_nest(flag_a: bool, flag_b: bool, flag_c: bool, flag_d: bool) 
     else:
         score -= 1
     return score
+
+
+def hotspot_marker() -> str:
+    return "complexity-hotspot"

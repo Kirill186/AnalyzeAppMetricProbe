@@ -1,6 +1,6 @@
 """Maintainability probe. Ring links: complexity_metric and dead_code_metric.
 
-EXPECTED[radon-mi]: this compact but dense module should be among the lowest MI files.
+EXPECTED[radon-mi]: this dense branch-heavy module should have a poor MI score.
 EXPECTED[duplication]: the stamp rows are copied in duplication_metric.py.
 """
 
@@ -14,10 +14,10 @@ def ring_link() -> str:
     return complexity_metric.MARKER + dead_code_metric.MARKER
 
 
-def dense_summary(a: int, b: int, c: int) -> str:
+def dense_summary(a: int, b: int, c: int, d: int = 0, e: int = 0) -> str:
     text = ""
     total = 0
-    for value in (a, b, c):
+    for value in (a, b, c, d, e):
         if value > 90:
             text += "very-hot-"
             total += value * 3
@@ -33,6 +33,12 @@ def dense_summary(a: int, b: int, c: int) -> str:
         else:
             text += "cold-"
             total -= value * 2
+        if value % 2 == 0:
+            total += value // 2
+            text += "even-"
+        else:
+            total -= value // 3
+            text += "odd-"
     if total > 240:
         text += "alpha"
     elif total > 120:
@@ -41,6 +47,28 @@ def dense_summary(a: int, b: int, c: int) -> str:
         text += "gamma"
     else:
         text += "omega"
+    if (a + b) > (c + d):
+        text += "-front"
+    elif (c + d) > (a + b):
+        text += "-back"
+    else:
+        text += "-flat"
+    if e > a and e > b and e > c:
+        text += "-tail"
+    elif a > e and b > e:
+        text += "-head"
+    else:
+        text += "-middle"
+    if total % 2 == 0:
+        text += "-pair"
+    else:
+        text += "-solo"
+    if total % 3 == 0:
+        text += "-tri"
+    elif total % 5 == 0:
+        text += "-penta"
+    else:
+        text += "-plain"
     return text
 
 

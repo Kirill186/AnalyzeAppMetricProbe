@@ -1,9 +1,10 @@
 """Dead-code probe. Ring links: maintainability_metric and duplication_metric.
 
 EXPECTED[vulture]: unreachable code after return.
-EXPECTED[vulture]: unused import in lint_metric may also appear in this card.
+EXPECTED[vulture]: unused imports in this file and lint_metric may also appear in this card.
 """
 
+import math
 import maintainability_metric
 import duplication_metric
 

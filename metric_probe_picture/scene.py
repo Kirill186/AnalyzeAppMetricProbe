@@ -1,4 +1,4 @@
-﻿"""Central composition module for the project-map sun picture.
+"""Central composition module for the project-map sun picture.
 
 EXPECTED[hotspot]: this file is touched several times so project map can color it.
 """
@@ -25,7 +25,7 @@ def build_scene() -> list[str]:
     """Build a tiny ASCII picture from separate modules."""
     palette = Palette(primary="yellow", accent="gold")
     canvas = Canvas(width=7, height=7, fill=".")
-    center = SunCenter(label="O", brightness=parse_brightness("too bright"))
+    center = SunCenter(label="O", brightness=1)
 
     draw_ray_north(canvas, palette)
     draw_ray_east(canvas, palette)
@@ -45,6 +45,7 @@ def describe_probe() -> str:
         str(len(stamp_a()) + len(stamp_b())),
         str(swallow_everything("0")),
         compress_weather_symbol(91, 73, 51, 31, 9),
+        str(parse_brightness("visible type probe")),
     ]
     return " | ".join(parts)
 

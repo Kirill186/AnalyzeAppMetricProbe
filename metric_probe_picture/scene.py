@@ -1,4 +1,7 @@
-﻿"""Central composition module for the project-map sun picture."""
+﻿"""Central composition module for the project-map sun picture.
+
+EXPECTED[hotspot]: this file is touched several times so project map can color it.
+"""
 
 from metric_probe_picture.canvas import Canvas, render_canvas
 from metric_probe_picture.complexity_maze import choose_ray_path
@@ -44,3 +47,7 @@ def describe_probe() -> str:
         compress_weather_symbol(91, 73, 51, 31, 9),
     ]
     return " | ".join(parts)
+
+
+def map_caption() -> str:
+    return "sun graph: center, rays, orbits, probes"

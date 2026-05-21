@@ -21,8 +21,4 @@ def duplicate_stamp_b() -> list[str]:
     rows.append("sun-row-04")
     rows.append("sun-row-05")
     rows.append("sun-row-06")
-    rows.append("sun-row-07")
-    rows.append("sun-row-08")
-    rows.append("sun-row-09")
-    rows.append("sun-row-10")
     return rows

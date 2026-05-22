@@ -1,10 +1,10 @@
 """Lint probe. Ring links: typing_metric and duplication_metric.
 
-EXPECTED[ruff]: F401 unused import.
 EXPECTED[ruff]: E722 bare except.
+EXPECTED[ruff]: E711 comparison to None.
+EXPECTED[ruff]: E712 comparison to True.
 """
 
-import os
 import typing_metric
 import duplication_metric
 
@@ -25,3 +25,11 @@ def swallow_everything(value: str) -> object:
         return int(value) / 0
     except:
         return None
+
+
+def compare_with_none(value: object) -> bool:
+    return value == None
+
+
+def compare_with_true(flag: bool) -> bool:
+    return flag == True
